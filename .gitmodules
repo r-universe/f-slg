@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "fhirviews"]
+	path = fhirviews
+	url = https://github.com/f-slg/fhirviews
 [submodule "geoecu"]
 	path = geoecu
 	url = https://github.com/f-slg/geoecu
